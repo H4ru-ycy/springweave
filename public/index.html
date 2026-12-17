@@ -204,6 +204,7 @@ footer small{color:var(--sub);font-size:13px}
 <script>
 {
 const SOFTWARE=[
+  {name:"頒布ノート",tag:"Webアプリ・同人サークル向け",desc:"取り置き・在庫・会計をまとめて管理。紙チケットのQRで取り置きを受け付け、電波のない会場でも会計を続けられます。15サークル限定・先着順です。",url:"https://hanpu-note.pages.dev/",label:"使ってみる"},
   {name:"購入金額計算ツール",tag:"Webアプリ・同人誌即売会向け",desc:"即売会で買う本の金額をまとめて計算。予算管理に便利です。",url:"https://doujin-buy-tool.h4ru-kyi2943.workers.dev/",label:"使ってみる"},
   {name:"売上計算ツール",tag:"Webアプリ・スマホ／タブレット対応",desc:"頒布物の売上をその場で計算・集計できるツールです。",url:"https://sales-calculation-software.pages.dev/",label:"使ってみる"},
   {name:"シネマチケットメモ",tag:"Webアプリ・映画を観る人へ",desc:"予約完了メールから上映情報を読み取り、一覧で管理できます。",url:"https://cinema-tickets-schedule.h4ru-kyi2943.workers.dev/",label:"使ってみる"},
@@ -215,7 +216,7 @@ const SOFTWARE=[
 /* 更新情報：ソフトを更新したら ver（バージョン）・date（更新日）・notes（更新内容）を書き換える。新しい日付順に並ぶ */
 const UPDATES=[
   {name:"購入金額計算ツール",ver:"Ver.2.2",date:"2026-12-15",notes:["「日付登録を省略」を追加。同じ日に複数のサークルを回るとき、2件目から日付の入力を省略できるように","省略をリセットする時刻を「設定」で指定できるように（日付が変わったときは自動でリセット）"]},
-  {name:"売上計算ツール",ver:"Ver.2.8",date:"2026-12-15",notes:["会計済みの商品を削除すると売上の記録が消えてしまう不具合を修正（会計済みの商品は削除できないように）","バックアップ / 引き継ぎに、在庫管理の頒布物と在庫数も含めるように","0円の頒布物（無配など）だけの会計も「会計完了」できるように","在庫管理から取り込んだ商品も、CSVの「在庫数」に数が入るように","商品を削除したとき、外部ディスプレイにもすぐ反映するように"]},
+  {name:"売上計算ツール",ver:"Ver.3.0",date:"2026-12-18",notes:["待機スライドショーに、お知らせ表示で作った文字を1枚のスライドとして追加できるように（何枚目に入れるかを選択・画像と一緒に並べ替え可能）","「入力した文字も流す」のON/OFFスイッチを追加。OFFの間は画像だけを流し、文字は一覧に残る","文字のスライドをタップすると、文字・色・大きさを後から編集できるように"]},
   {name:"シネマチケットメモ",ver:"v1.8.1",date:"2026-12-15",notes:["メニューに「supported by SPRINGWEAVE」を追加（ロゴのタップでSPRINGWEAVEのページを開く）"]},
   {name:"PDF・PSD・PNG・JPG 一括変換",ver:"v1.8.0",date:"2026-12-15",notes:["CMYKカラーを、PDFへの書き出し（PSD・PNG・JPG→PDF）とJPG→JPGでも選べるように。PDFはDeviceCMYKの画像、JPGはPhotoshop形式のCMYK JPGで保存します。"]},
   {name:"PDFテキスト抽出",ver:"",date:"2026-12-15",notes:["ページ右上に「supported by SPRINGWEAVE」を追加（ロゴのタップでSPRINGWEAVEのページを開く）"]},
